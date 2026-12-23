@@ -21,6 +21,7 @@
 		// https://www.typescriptlang.org/tsconfig/#Language_and_Environment_6254
 		"moduleDetection": "force",
 		// https://www.typescriptlang.org/tsconfig/#Projects_6255
+		"composite": true,
 		"incremental": true,
 		// https://www.typescriptlang.org/tsconfig/#Completeness_6257
 		"skipLibCheck": true,
