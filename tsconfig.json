@@ -14,7 +14,6 @@
 		"noUnusedParameters": true,
 		// https://www.typescriptlang.org/tsconfig/#Emit_6246
 		"noEmit": true,
-		"outDir": "${configDir}/node_modules/.cache/tsc/outDir",
 		// https://www.typescriptlang.org/tsconfig/#Interop_Constraints_6252
 		"verbatimModuleSyntax": true,
 		"erasableSyntaxOnly": true,
